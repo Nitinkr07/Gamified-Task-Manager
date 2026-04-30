@@ -1,5 +1,5 @@
 import { useState, useMemo } from "react";
-import { useTask } from "../context/TaskContext";
+import { useTask } from "../Context/TaskContext";
 
 function TaskList() {
   const { tasks, completeTask, deleteTask, clearAllTasks } = useTask();

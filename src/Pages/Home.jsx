@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { useTask } from "../context/TaskContext";
-import TaskInput from "../components/TaskInput";
-import TaskList from "../components/TaskList";
-import Stats from "../components/Stats";
+import { useTask } from "../Context/TaskContext";
+import TaskInput from "../Components/TaskInput";
+import TaskList from "../Components/TaskList";
+import Stats from "../Components/Stats";
 
 function Home() {
   const { xp, streak } = useTask();
