@@ -1,5 +1,5 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import { TaskProvider } from "./context/TaskContext";
+import { TaskProvider } from "./Context/TaskContext";
 import { Suspense, lazy } from "react";
 import ErrorBoundary from "./Components/ErrorBoundary";
 import "./App.css";
